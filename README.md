@@ -13,7 +13,7 @@ completed June 25, 2026 · verification `55725DA3-E`).
 
 ## Case study
 
-The full write-up, designed as a LinkedIn carousel
+The full write-up, designed as a slide deck
 ([download PDF](carousel/dist/Hotel-Cancellations-Carousel.pdf)):
 
 | | |
@@ -59,7 +59,7 @@ and is dropped before training to keep evaluation honest.
 │   └── resort_hotel_bookings.csv                  # source data (Kaggle subset)
 ├── certificate/
 │   └── PyTorch-for-Classification-Codecademy.pdf  # course completion certificate
-└── carousel/                                       # LinkedIn case-study carousel
+└── carousel/                                       # case-study slide deck
     ├── build.py        # generates the 9 slide HTML files + all.html
     ├── render.sh       # renders HTML → PNG + combined PDF (headless Chrome)
     ├── style.css       # Anthropic-inspired editorial design system
