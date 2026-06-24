@@ -7,6 +7,10 @@ The project is a small end-to-end machine-learning case study: import and
 inspect the data, clean and engineer features, train a binary classifier,
 and evaluate it with metrics that hold up under class imbalance.
 
+Built as the capstone for Codecademy's **PyTorch for Classification** course
+([certificate](certificate/PyTorch-for-Classification-Codecademy.pdf) ·
+completed June 25, 2026 · verification `55725DA3-E`).
+
 ## Results
 
 | Metric | Value |
@@ -40,6 +44,8 @@ and is dropped before training to keep evaluation honest.
 ├── Predicting Hotel Booking Cancellations.ipynb   # the analysis & model
 ├── datasets/
 │   └── resort_hotel_bookings.csv                  # source data (Kaggle subset)
+├── certificate/
+│   └── PyTorch-for-Classification-Codecademy.pdf  # course completion certificate
 └── carousel/                                       # LinkedIn case-study carousel
     ├── build.py        # generates the 9 slide HTML files + all.html
     ├── render.sh       # renders HTML → PNG + combined PDF (headless Chrome)
