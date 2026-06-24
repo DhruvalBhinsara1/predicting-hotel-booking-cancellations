@@ -11,6 +11,19 @@ Built as the capstone for Codecademy's **PyTorch for Classification** course
 ([certificate](certificate/PyTorch-for-Classification-Codecademy.pdf) ·
 completed June 25, 2026 · verification `55725DA3-E`).
 
+## Case study
+
+The full write-up, designed as a LinkedIn carousel
+([download PDF](carousel/dist/Hotel-Cancellations-Carousel.pdf)):
+
+| | |
+|:--:|:--:|
+| <img src="carousel/dist/png/slide-1.png" width="420"> | <img src="carousel/dist/png/slide-2.png" width="420"> |
+| <img src="carousel/dist/png/slide-3.png" width="420"> | <img src="carousel/dist/png/slide-4.png" width="420"> |
+| <img src="carousel/dist/png/slide-5.png" width="420"> | <img src="carousel/dist/png/slide-6.png" width="420"> |
+| <img src="carousel/dist/png/slide-7.png" width="420"> | <img src="carousel/dist/png/slide-8.png" width="420"> |
+| <img src="carousel/dist/png/slide-9.png" width="420"> | |
+
 ## Results
 
 | Metric | Value |
